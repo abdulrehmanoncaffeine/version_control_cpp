@@ -1,0 +1,11 @@
+﻿.vscode/
+*.exe
+*.obj
+*.o
+*.pdb
+*.ilk
+*.log
+build/
+Debug/
+Release/
+.vs/
